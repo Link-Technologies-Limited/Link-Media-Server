@@ -1,0 +1,37 @@
+{
+  "enforce": false,
+  "default_role": "user",
+  "roles": {
+    "admin": {
+      "allow": [
+        "*"
+      ],
+      "deny": [],
+      "permissions": [
+        "admin",
+        "read",
+        "write",
+        "delete"
+      ]
+    },
+    "user": {
+      "allow": [
+        "music:/",
+        "pictures:/",
+        "videos:/"
+      ],
+      "deny": [],
+      "permissions": [
+        "read"
+      ]
+    }
+  },
+  "users": {
+    "master": {
+      "role": "admin",
+      "allow": [],
+      "deny": [],
+      "permissions": []
+    }
+  }
+}

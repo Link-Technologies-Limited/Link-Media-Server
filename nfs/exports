@@ -1,0 +1,6 @@
+# MediaServer Music Library
+/home/aidanw/Music/ 192.168.0.0/16(rw,sync,no_subtree_check,no_root_squash,fsid=1)
+# MediaServer Photo Library
+/home/aidanw/Pictures/ 192.168.0.0/16(rw,sync,no_subtree_check,no_root_squash,fsid=2)
+# MediaServer Video Library
+/home/aidanw/Videos/ 192.168.0.0/16(rw,sync,no_subtree_check,no_root_squash,fsid=3)

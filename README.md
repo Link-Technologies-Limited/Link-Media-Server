@@ -1,4 +1,4 @@
-# Link Media Server
+# Link Media Server (Stable Beta)
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-active-success?style=for-the-badge&labelColor=1e1e1e">

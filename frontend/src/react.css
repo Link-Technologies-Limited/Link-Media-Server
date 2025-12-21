@@ -1,0 +1,81 @@
+.stats-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin: 1.5rem 0;
+}
+
+.stat-card {
+  background: rgba(8, 16, 28, 0.7);
+  border: 1px solid rgba(120, 180, 220, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.stat-card.accent {
+  border-color: rgba(255, 120, 200, 0.4);
+}
+
+.stat-card.success {
+  border-color: rgba(110, 220, 130, 0.4);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: rgba(220, 230, 240, 0.6);
+  margin-bottom: 0.4rem;
+}
+
+.stat-value {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.panel {
+  margin-top: 1.5rem;
+  background: rgba(12, 18, 30, 0.6);
+  border: 1px solid rgba(120, 180, 220, 0.2);
+  border-radius: 14px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(120, 180, 220, 0.1);
+}
+
+.panel-body {
+  padding: 1rem 1.25rem 1.5rem;
+}
+
+.extension-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.extension-card {
+  background: rgba(4, 10, 18, 0.8);
+  border: 1px solid rgba(120, 180, 220, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.extension-card h3 {
+  margin: 0 0 0.4rem;
+}
+
+.extension-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: rgba(220, 230, 240, 0.6);
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 1rem;
+  font-size: 0.85rem;
+}
